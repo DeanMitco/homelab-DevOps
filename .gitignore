@@ -1,0 +1,31 @@
+# IDE metadata and local build output (including nested projects)
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.secrets/
+*.agekey
+*.pfx
+*.p12
+kubeconfig.local*
+
+# Generated OpenTofu/Terraform data; commit .terraform.lock.hcl
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.auto.tfvars
+*.auto.tfvars.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
