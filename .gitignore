@@ -11,20 +11,41 @@ TestResults/
 # Local credentials and environment files
 .env
 .env.*
+*.env
 !.env.example
 .secrets/
+.private/
 *.agekey
+*.key
+*.pem
+id_rsa
+id_ed25519
 *.pfx
 *.p12
 kubeconfig.local*
+*.local.yml
+*.local.yaml
+*.local.ini
+*.retry
+
+# Device backups, raw exports and packet captures
+*.backup
+*.rsc
+config.xml
+config-*.xml
+*.pcap
+*.pcapng
 
 # Generated OpenTofu/Terraform data; commit .terraform.lock.hcl
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfplan
-*.auto.tfvars
-*.auto.tfvars.json
+*.tfvars
+*.tfvars.json
+*.tfplan.*
+crash.log
+crash.*.log
 
 # OS metadata
 .DS_Store
