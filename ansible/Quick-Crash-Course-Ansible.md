@@ -23,4 +23,25 @@ Ansibles automation is designed around the following principles:
 - Idempotence and predictability
     The system state of the playbook does not change even if the playbook runs multiple times.
 
-Resources: https://docs.ansible.com/projects/ansible/latest/getting_started/introduction.html 
+Resources: https://docs.ansible.com/projects/ansible/latest/getting_started/introduction.
+
+
+-------------------------
+Over with the crash course, now to the real Shit!
+
+Getting started:
+
+Ansible automates the mangement of remote Systems and it needs 2 Nodes and 1 Inventory.
+
+1. Control Node
+System to run ansible commands
+2. Inventory
+Describe your host deployments / list of managed nodes
+3. Manged node
+A remote system/host ansible controls
+
+Resources: https://docs.ansible.com/projects/ansible/latest/getting_started/index.html
+
+Inventory
+https://docs.ansible.com/projects/ansible/latest/getting_started/get_started_inventory.html
+https://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory.html
